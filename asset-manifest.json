@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/tablecharts/static/css/main.5443b81b.css",
+    "main.js": "/tablecharts/static/js/main.aa73a23a.js",
+    "index.html": "/tablecharts/index.html",
+    "main.5443b81b.css.map": "/tablecharts/static/css/main.5443b81b.css.map",
+    "main.aa73a23a.js.map": "/tablecharts/static/js/main.aa73a23a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5443b81b.css",
+    "static/js/main.aa73a23a.js"
+  ]
+}
